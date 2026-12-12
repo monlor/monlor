@@ -2,10 +2,15 @@
 <h3 align="center">👋 Hello! I'm monlor.</h3>
 
 <p align="center">
+  <a href="https://www.lumzel.app/?utm_source=github&utm_medium=profile&utm_campaign=monlor_readme">Lumzel</a> •
   <a href="https://www.monlor.com">Blog</a> •
   <a href="https://github.com/monlor">GitHub</a> •
   <a href="https://link.monlor.com">Links</a>
 </p>
+
+### Currently Building
+
+- **[Lumzel](https://www.lumzel.app/?utm_source=github&utm_medium=profile&utm_campaign=monlor_readme)** — 100% local Rust + Tauri AI Bot & Multi-Agent Workbench. Run Claude Code, Codex, Gemini & 10+ coding agents in parallel Git worktrees, track 5h/7d quota limits with one-click account switching, and manage your projects remotely via WeChat / Feishu / Telegram.
 
 ### Github Statistics
 
